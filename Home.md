@@ -1,1 +1,1 @@
-Welcome to the princestha wiki!
+Welcome to the wiki!
